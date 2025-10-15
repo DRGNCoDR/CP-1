@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://cr228unako0y1"]
+
+[ext_resource type="Texture2D" uid="uid://cveeeqnihrwwo" path="res://img/cards/card.png" id="1_dirr7"]
+[ext_resource type="Script" uid="uid://bnky2ob2ue2sd" path="res://scripts/card.gd" id="2_niv0m"]
+
+[node name="card" type="Sprite2D"]
+scale = Vector2(0.9295586, 0.97825813)
+texture = ExtResource("1_dirr7")
+script = ExtResource("2_niv0m")
+
+[node name="Name" type="RichTextLabel" parent="."]
+offset_left = -72.07722
+offset_top = 60.31127
+offset_right = 74.22877
+offset_bottom = 90.97803
+horizontal_alignment = 1
+
+[node name="Magic" type="RichTextLabel" parent="."]
+offset_left = 25.818707
+offset_top = 105.289185
+offset_right = 57.016304
+offset_bottom = 128.80035
+horizontal_alignment = 2
+
+[node name="Physical" type="RichTextLabel" parent="."]
+offset_left = -50.561634
+offset_top = 105.289185
+offset_right = -12.909363
+offset_bottom = 128.80038

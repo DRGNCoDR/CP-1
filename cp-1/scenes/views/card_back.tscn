@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b573kcd21wfe6"]
+
+[ext_resource type="Texture2D" uid="uid://bcwubdt5i1ioh" path="res://img/cards/card-back.png" id="1_6l3xs"]
+
+[node name="CardBack" type="Sprite2D"]
+texture = ExtResource("1_6l3xs")

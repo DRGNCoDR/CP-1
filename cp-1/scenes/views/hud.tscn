@@ -1,0 +1,107 @@
+[gd_scene load_steps=4 format=3 uid="uid://dlfoj3sg1or0g"]
+
+[ext_resource type="Texture2D" uid="uid://c8dqnouqlq11x" path="res://img/views/playing.png" id="1_sp0lc"]
+[ext_resource type="PackedScene" uid="uid://b573kcd21wfe6" path="res://scenes/views/card_back.tscn" id="2_nuwt4"]
+[ext_resource type="PackedScene" uid="uid://cr228unako0y1" path="res://scenes/views/card.tscn" id="3_nuwt4"]
+
+[node name="Playing" type="Node"]
+
+[node name="HUD" type="Sprite2D" parent="."]
+position = Vector2(240, 362)
+texture = ExtResource("1_sp0lc")
+
+[node name="Action Buttons" type="Node" parent="HUD"]
+
+[node name="Attack" type="Button" parent="HUD/Action Buttons"]
+offset_left = 39.5
+offset_top = 666.5
+offset_right = 97.5
+offset_bottom = 697.5
+scale = Vector2(1.4800016, 0.78131133)
+text = "Attack"
+metadata/_edit_group_ = true
+
+[node name="Defend" type="Button" parent="HUD/Action Buttons"]
+offset_left = 188.5
+offset_top = 667.5
+offset_right = 253.5
+offset_bottom = 698.5
+scale = Vector2(1.4800016, 0.78131133)
+text = "Defend
+"
+metadata/_edit_group_ = true
+
+[node name="Run" type="Button" parent="HUD/Action Buttons"]
+offset_left = 358.5
+offset_top = 666.5
+offset_right = 397.5
+offset_bottom = 697.5
+scale = Vector2(1.4800014, 0.7813133)
+text = "Run"
+metadata/_edit_group_ = true
+
+[node name="CardBack" parent="HUD" instance=ExtResource("2_nuwt4")]
+position = Vector2(-119.5, 17.5)
+
+[node name="drawCard" type="Button" parent="HUD/CardBack"]
+offset_left = -96.0
+offset_top = -151.0
+offset_right = 97.0
+offset_bottom = 153.0
+shortcut_feedback = false
+flat = true
+
+[node name="card" parent="HUD" instance=ExtResource("3_nuwt4")]
+visible = false
+position = Vector2(115, 20.999985)
+
+[node name="Player Information" type="Node" parent="HUD"]
+
+[node name="Player Class" type="RichTextLabel" parent="HUD/Player Information"]
+offset_left = 21.0
+offset_top = 44.0
+offset_right = 169.0
+offset_bottom = 84.0
+text = "Player Class
+"
+
+[node name="Player Attack" type="RichTextLabel" parent="HUD/Player Information"]
+offset_left = 74.0
+offset_top = 89.0
+offset_right = 222.0
+offset_bottom = 129.0
+text = "0
+"
+vertical_alignment = 1
+
+[node name="Player Defense" type="RichTextLabel" parent="HUD/Player Information"]
+offset_left = 75.0
+offset_top = 128.0
+offset_right = 223.0
+offset_bottom = 168.0
+text = "0
+"
+vertical_alignment = 1
+
+[node name="Score" type="RichTextLabel" parent="HUD"]
+offset_left = 142.0
+offset_top = -239.0
+offset_right = 231.0
+offset_bottom = -199.0
+text = "0
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Score2" type="RichTextLabel" parent="HUD"]
+offset_left = 140.0
+offset_top = -270.0
+offset_right = 229.0
+offset_bottom = -230.0
+text = "Score
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="button_up" from="HUD/Action Buttons/Run" to="HUD/card" method="_on_draw_card_button_up"]
+[connection signal="button_up" from="HUD/CardBack/drawCard" to="HUD/card" method="_on_draw_card_button_up"]
