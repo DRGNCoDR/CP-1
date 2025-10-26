@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://o3w2hr2c4mg3"]
+
+[ext_resource type="Texture2D" uid="uid://bcwubdt5i1ioh" path="res://img/cards/card-back.png" id="1_0eaq4"]
+[ext_resource type="Script" uid="uid://41a2etxdydem" path="res://scripts/main_menu.gd" id="1_tmfrn"]
+
+[node name="MainMenu" type="Node2D"]
+script = ExtResource("1_tmfrn")
+
+[node name="background" type="Sprite2D" parent="."]
+position = Vector2(240.25, 330.25)
+scale = Vector2(2.2323945, 2.042056)
+texture = ExtResource("1_0eaq4")
+
+[node name="play_button" type="Button" parent="."]
+offset_left = 353.0
+offset_top = 671.0
+offset_right = 467.0
+offset_bottom = 706.0
+text = "Play"
+
+[connection signal="button_up" from="play_button" to="." method="_on_play_button_button_up"]

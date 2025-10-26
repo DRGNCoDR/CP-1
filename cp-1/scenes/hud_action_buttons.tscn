@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bxgulttrugdwc"]
+
+[node name="Action Buttons" type="Node"]
+
+[node name="Attack" type="Button" parent="."]
+offset_left = 39.5
+offset_top = 666.5
+offset_right = 97.5
+offset_bottom = 697.5
+scale = Vector2(1.4800016, 0.78131133)
+text = "Attack"
+metadata/_edit_group_ = true
+
+[node name="Defend" type="Button" parent="."]
+offset_left = 188.5
+offset_top = 667.5
+offset_right = 253.5
+offset_bottom = 698.5
+scale = Vector2(1.4800016, 0.78131133)
+text = "Defend
+"
+metadata/_edit_group_ = true
+
+[node name="Run" type="Button" parent="."]
+offset_left = 358.5
+offset_top = 666.5
+offset_right = 397.5
+offset_bottom = 697.5
+scale = Vector2(1.4800014, 0.7813133)
+text = "Run"
+metadata/_edit_group_ = true
