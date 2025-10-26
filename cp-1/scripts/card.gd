@@ -20,6 +20,8 @@ func getNextCard():
 	var cardNameCount = cardNames.size() - 1 
 	var cardSelected = rng.randi_range(0, cardNameCount)	
 	
+	UpdateRound()
+	
 	return cardSelected
 
 func setCardProperties(cardNameInx):	
@@ -54,3 +56,14 @@ func getSelectedCard():
 			magic = "1"
 
 	setCardProperties(currentCard)
+
+func UpdateRound() :
+	#Round Number Update
+	PlayerVars.currentRound += 1
+	
+	if (PlayerVars.currentRound <= PlayerVars.maxRounds):
+		$"../RoundNumber".text = str(PlayerVars.currentRound)
+	else:
+		get_tree().change_scene_to_file("res://scenes/views/MainMenu.tscn")	
+		
+		

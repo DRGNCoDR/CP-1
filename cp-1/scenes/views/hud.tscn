@@ -78,5 +78,24 @@ text = "Score
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Round" type="Label" parent="HUD"]
+offset_left = 81.0
+offset_top = -326.0
+offset_right = 132.0
+offset_bottom = -277.0
+text = "Round"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RoundNumber" type="RichTextLabel" parent="HUD"]
+offset_left = 64.0
+offset_top = -284.0
+offset_right = 153.0
+offset_bottom = -244.0
+text = "0
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [connection signal="button_up" from="HUD/Action Buttons/Run" to="HUD/card" method="_on_draw_card_button_up"]
 [connection signal="button_up" from="HUD/CardBack/drawCard" to="HUD/card" method="_on_draw_card_button_up"]
