@@ -12,25 +12,13 @@ enum selectedCard  { Ghost,	Litch,	Dragon,	Pheonix, Minotar}
 
 #Click on the deck
 func _on_draw_card_button_up():		
-	getSelectedCard()
+	getNextCard()
+	
 	#show the card
 	$".".visible = true;
-
+	
 func getNextCard():
-	var cardNameCount = cardNames.size() - 1 
-	var cardSelected = rng.randi_range(0, cardNameCount)	
-	
-	UpdateRound()
-	
-	return cardSelected
-
-func setCardProperties(cardNameInx):	
-	$Name.text = cardNames[cardNameInx]
-	$Magic.text = magic
-	$Physical.text = attack
-
-func getSelectedCard():
-	var cardSelected = getNextCard()
+	var cardSelected = randomizeCard()
 	
 	#Set the values based on the selected card
 	match  cardNames[cardSelected]:
@@ -57,7 +45,20 @@ func getSelectedCard():
 
 	setCardProperties(currentCard)
 
-func UpdateRound() :
+func randomizeCard():
+	var cardNameCount = cardNames.size() - 1 
+	var cardSelected = rng.randi_range(0, cardNameCount)	
+	
+	return cardSelected
+
+func setCardProperties(cardNameInx):	
+	$Name.text = cardNames[cardNameInx]
+	$Magic.text = magic
+	$Physical.text = attack
+	
+	updateRound()
+	
+func updateRound() :
 	#Round Number Update
 	PlayerVars.currentRound += 1
 	
@@ -65,5 +66,3 @@ func UpdateRound() :
 		$"../RoundNumber".text = str(PlayerVars.currentRound)
 	else:
 		get_tree().change_scene_to_file("res://scenes/views/MainMenu.tscn")	
-		
-		
