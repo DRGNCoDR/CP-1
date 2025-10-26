@@ -18,4 +18,4 @@ offset_right = 467.0
 offset_bottom = 706.0
 text = "Play"
 
-[connection signal="button_up" from="play_button" to="." method="_on_play_button_button_up"]
+[connection signal="button_up" from="play_button" to="." method="_on_play_button_up"]

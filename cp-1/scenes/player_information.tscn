@@ -1,29 +1,34 @@
-[gd_scene format=3 uid="uid://cfbl7aayhm8rb"]
+[gd_scene load_steps=2 format=3 uid="uid://cfbl7aayhm8rb"]
+
+[ext_resource type="Script" uid="uid://by82rqdht2j28" path="res://scripts/player_information.gd" id="1_ulo0r"]
 
 [node name="Player Information" type="Node"]
+script = ExtResource("1_ulo0r")
 
 [node name="Player Class" type="RichTextLabel" parent="."]
-offset_left = 21.0
-offset_top = 44.0
-offset_right = 169.0
-offset_bottom = 84.0
+offset_left = 19.0
+offset_top = 48.0
+offset_right = 380.0
+offset_bottom = 88.0
 text = "Player Class
 "
 
 [node name="Player Attack" type="RichTextLabel" parent="."]
-offset_left = 74.0
-offset_top = 89.0
-offset_right = 222.0
-offset_bottom = 129.0
+offset_left = 72.0
+offset_top = 87.0
+offset_right = 130.0
+offset_bottom = 123.0
 text = "0
 "
 vertical_alignment = 1
 
 [node name="Player Defense" type="RichTextLabel" parent="."]
-offset_left = 75.0
-offset_top = 128.0
-offset_right = 223.0
-offset_bottom = 168.0
+offset_left = 183.0
+offset_top = 89.0
+offset_right = 241.0
+offset_bottom = 122.0
 text = "0
 "
 vertical_alignment = 1
+
+[connection signal="ready" from="Player Class" to="." method="_on_player_class_ready"]

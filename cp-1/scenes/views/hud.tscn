@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://dlfoj3sg1or0g"]
+[gd_scene load_steps=5 format=3 uid="uid://dlfoj3sg1or0g"]
 
 [ext_resource type="Texture2D" uid="uid://c8dqnouqlq11x" path="res://img/views/playing.png" id="1_sp0lc"]
 [ext_resource type="PackedScene" uid="uid://b573kcd21wfe6" path="res://scenes/views/card_back.tscn" id="2_nuwt4"]
 [ext_resource type="PackedScene" uid="uid://cr228unako0y1" path="res://scenes/views/card.tscn" id="3_nuwt4"]
+[ext_resource type="PackedScene" uid="uid://cfbl7aayhm8rb" path="res://scenes/player_information.tscn" id="4_yyvnk"]
 
 [node name="Playing" type="Node"]
 
@@ -55,49 +56,23 @@ flat = true
 visible = false
 position = Vector2(115, 20.999985)
 
-[node name="Player Information" type="Node" parent="HUD"]
+[node name="Player Information" parent="HUD" instance=ExtResource("4_yyvnk")]
 
-[node name="Player Class" type="RichTextLabel" parent="HUD/Player Information"]
-offset_left = 21.0
-offset_top = 44.0
-offset_right = 169.0
-offset_bottom = 84.0
-text = "Player Class
-"
-
-[node name="Player Attack" type="RichTextLabel" parent="HUD/Player Information"]
-offset_left = 74.0
-offset_top = 89.0
-offset_right = 222.0
-offset_bottom = 129.0
-text = "0
-"
-vertical_alignment = 1
-
-[node name="Player Defense" type="RichTextLabel" parent="HUD/Player Information"]
-offset_left = 75.0
-offset_top = 128.0
-offset_right = 223.0
-offset_bottom = 168.0
-text = "0
-"
-vertical_alignment = 1
-
-[node name="Score" type="RichTextLabel" parent="HUD"]
-offset_left = 142.0
-offset_top = -239.0
-offset_right = 231.0
-offset_bottom = -199.0
+[node name="Score" type="Label" parent="HUD"]
+offset_left = 170.0
+offset_top = -277.0
+offset_right = 214.0
+offset_bottom = -228.0
 text = "0
 "
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Score2" type="RichTextLabel" parent="HUD"]
-offset_left = 140.0
-offset_top = -270.0
-offset_right = 229.0
-offset_bottom = -230.0
+offset_left = 148.0
+offset_top = -321.0
+offset_right = 237.0
+offset_bottom = -281.0
 text = "Score
 "
 horizontal_alignment = 1

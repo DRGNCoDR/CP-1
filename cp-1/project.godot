@@ -15,6 +15,10 @@ run/main_scene="uid://o3w2hr2c4mg3"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+PlayerVars="*res://scripts/singletons/playerVars.gd"
+
 [display]
 
 window/size/viewport_width=480

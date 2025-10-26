@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3 uid="uid://cftxs30g2qgca"]
+
+[ext_resource type="Texture2D" uid="uid://bl0h8jku60wkd" path="res://img/views/pycBackground.png" id="1_2386g"]
+[ext_resource type="Script" uid="uid://d2n0en4lmsi3c" path="res://scripts/character_select.gd" id="1_j3vcf"]
+
+[node name="CharacterSelect" type="Node2D"]
+script = ExtResource("1_j3vcf")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(240, 363)
+texture = ExtResource("1_2386g")
+
+[node name="Warrior" type="Button" parent="."]
+offset_left = 177.0
+offset_top = 241.0
+offset_right = 441.0
+offset_bottom = 306.0
+theme_override_font_sizes/font_size = 20
+text = "Warrior"
+
+[node name="Mage" type="Button" parent="."]
+offset_left = 175.0
+offset_top = 365.0
+offset_right = 439.0
+offset_bottom = 430.0
+theme_override_font_sizes/font_size = 20
+text = "Mage"
+
+[node name="Ranger" type="Button" parent="."]
+offset_left = 175.0
+offset_top = 497.0
+offset_right = 439.0
+offset_bottom = 562.0
+theme_override_font_sizes/font_size = 20
+text = "Ranger"
+
+[connection signal="button_up" from="Warrior" to="." method="_on_warrior_button_up"]
+[connection signal="button_up" from="Mage" to="." method="_on_mage_button_up"]
+[connection signal="button_up" from="Ranger" to="." method="_on_ranger_button_up"]
